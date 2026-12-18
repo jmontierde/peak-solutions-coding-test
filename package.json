@@ -1,0 +1,19 @@
+{
+  "name": "peak-solution-coding-test",
+  "version": "1.0.0",
+  "description": "Export open service requests from a paginated mock API to CSV.",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "tsx --test src/exportOpenRequests.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
